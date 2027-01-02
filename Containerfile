@@ -1,4 +1,4 @@
-FROM ghcr.io/ublue-os/fedora-toolbox@sha256:152d578a893dc0d96239f92b50e46d3d238c0b4aebca89094ee118f3a407af77 as base
+FROM ghcr.io/ublue-os/fedora-toolbox@sha256:9ddd6ec5eae2ce09cc006e78cb54a0febc8117f231526d0f4799b7ab43b9bafb as base
 
 LABEL com.github.containers.toolbox="true" \
       usage="This image is meant to be used with the toolbox or distrobox command" \
